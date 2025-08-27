@@ -1,0 +1,8 @@
+# Copy và paste từng lệnh vào PowerShell mới (AS ADMINISTRATOR)
+
+# 1. Đi đến thư mục dự án
+cd "C:\Users\PhamTriHien\Web Truyentranh"
+
+# 2. Khởi động website (nếu chưa chạy)
+npm run dev
+
